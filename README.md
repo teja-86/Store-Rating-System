@@ -81,7 +81,7 @@ The Store Rating Platform enables a structured system where users interact with 
 
 ### 1️⃣ Clone Repository
 ```bash
-git clone https://github.com/teja-86/Roxiler_Full_Stack_Assesment.git
+git clone https://github.com/teja-86/Store-Rating-System.git
 ```
 
 ### 2️⃣ Backend Setup
