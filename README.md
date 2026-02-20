@@ -86,7 +86,7 @@ git clone https://github.com/teja-86/Store-Rating-System.git
 
 ### 2️⃣ Backend Setup
 ```bash
-cd Roxiler_Full_Stack_Assesment
+cd Store-Rating-System
 cd backend
 npm install
 ```
@@ -95,7 +95,7 @@ npm install
   DB_HOST=localhost
   DB_USER=root
   DB_PASSWORD=yourpassword
-  DB_NAME=store_rating
+  DB_NAME=store_rating_system
   JWT_SECRET=your_jwt_secret
   ```
 - Create MySQL schema:
@@ -109,7 +109,7 @@ npm install
 
 ### 3️⃣ Frontend Setup
 ```bash
-cd Roxiler_Full_Stack_Assesment
+cd Store-Rating-System
 cd frontend
 npm install
 npm run dev
